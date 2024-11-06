@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/clubs"
+        android:title="Clubs"
+        android:icon="@drawable/baseline_clubs"/>
+
+    <item
+        android:id="@+id/my_clubs"
+        android:icon="@drawable/baseline_my_clubs"
+        android:title="My Clubs" />
+    <item
+        android:id="@+id/events"
+        android:icon="@drawable/baseline_event"
+        android:title="Events" />
+
+</menu>

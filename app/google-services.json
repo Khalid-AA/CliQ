@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "834625969110",
+    "project_id": "cliq01",
+    "storage_bucket": "cliq01.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:834625969110:android:8def7ff14d2ffece7b6277",
+        "android_client_info": {
+          "package_name": "com.example.cliq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBe6Lqh8f3fXcqWCaACDw0SUkW_4se1sPY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
