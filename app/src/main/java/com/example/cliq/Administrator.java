@@ -73,7 +73,7 @@ public class Administrator extends AppCompatActivity {
         tv_remove_event.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                startActivity(new Intent(Administrator.this, RemoveEvent.class));
+                startActivity(new Intent(Administrator.this, RemovableEvents.class));
             }
         });
 

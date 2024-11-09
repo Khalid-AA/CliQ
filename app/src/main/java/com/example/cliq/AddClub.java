@@ -98,10 +98,16 @@ public class AddClub extends AppCompatActivity {
                 time_from = tv_selected_time_from.getText().toString();
                 time_to = tv_selected_time_to.getText().toString();
 
+                // Regular expression to match special characters (e.g. !, ?, ., etc.)
+                String specialCharactersRegex = ".*[!@#$%^&*(),.?\":{}|<>].*";
+
                 if (club_name.isEmpty()) {
                     et_club_name.setError("Club Name is Required");
                     et_club_name.requestFocus();
-                } else if (club_email.isEmpty()) {
+                }else if (club_name.matches(specialCharactersRegex)) {
+                    et_club_name.setError("Club Name should not contain special characters like !, ?, ., etc.");
+                    et_club_name.requestFocus();
+                }  else if (club_email.isEmpty()) {
                     et_club_email.setError("Club Email is Required");
                     et_club_email.requestFocus();
                 } else if (objective.isEmpty()) {
