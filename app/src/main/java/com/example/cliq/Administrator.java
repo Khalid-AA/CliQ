@@ -3,6 +3,7 @@ package com.example.cliq;
 import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
+import android.widget.ImageView;
 import android.widget.TextView;
 import android.widget.Toast;
 
@@ -20,6 +21,7 @@ public class Administrator extends AppCompatActivity {
     private static final String TAG = "Administrator";
 
     TextView tv_add_club, tv_remove_club, tv_club_members, tv_add_event, tv_remove_event, tv_logout;
+    ImageView btn_logout;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -34,12 +36,12 @@ public class Administrator extends AppCompatActivity {
 
 
         // Initializing
-        tv_add_club = findViewById(R.id.tv_add_club);
-        tv_remove_club = findViewById(R.id.tv_remove_club);
-        tv_club_members = findViewById(R.id.tv_club_members);
-        tv_add_event = findViewById(R.id.tv_add_event);
-        tv_remove_event = findViewById(R.id.tv_remove_event);
-        tv_logout = findViewById(R.id.tv_logout);
+        tv_add_club = findViewById(R.id.tv_addClub);
+        tv_remove_club = findViewById(R.id.tv_editClub);
+        tv_club_members = findViewById(R.id.tv_editMember);
+        tv_add_event = findViewById(R.id.tv_addEvent);
+        tv_remove_event = findViewById(R.id.tv_editEvent);
+        btn_logout = findViewById(R.id.btn_logout);
 
 
         tv_add_club.setOnClickListener(new View.OnClickListener() {
@@ -77,7 +79,7 @@ public class Administrator extends AppCompatActivity {
             }
         });
 
-        tv_logout.setOnClickListener(new View.OnClickListener() {
+        btn_logout.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
                 FirebaseAuth.getInstance().signOut();
