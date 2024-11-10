@@ -187,7 +187,7 @@ public class EnrollEvent extends AppCompatActivity {
                 .addOnCompleteListener(task -> {
                     if (task.isSuccessful()) {
                         // Update available seats
-                        eventRef.child("seats").setValue(availableSeats - 1)
+                        eventRef.child("seats").setValue(String.valueOf(availableSeats - 1))
                                 .addOnCompleteListener(seatTask -> {
                                     if (seatTask.isSuccessful()) {
                                         Toast.makeText(EnrollEvent.this, "Student added to event's member list", Toast.LENGTH_SHORT).show();
@@ -224,7 +224,7 @@ public class EnrollEvent extends AppCompatActivity {
                 .addOnCompleteListener(task -> {
                     if (task.isSuccessful()) {
                         // Update available seats
-                        eventRef.child("seats").setValue(availableSeats + 1)
+                        eventRef.child("seats").setValue(String.valueOf(availableSeats + 1))
                                 .addOnCompleteListener(seatTask -> {
                                     if (seatTask.isSuccessful()) {
                                         Toast.makeText(EnrollEvent.this, "Student removed from event's member list", Toast.LENGTH_SHORT).show();

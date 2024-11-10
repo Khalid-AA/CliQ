@@ -33,7 +33,6 @@
             android:layout_marginStart="10dp"
             android:layout_below="@id/event_title"
             android:singleLine="true"
-            android:textColor="#FFFFFF"
             android:textSize="18sp"/>
 
         <TextView
@@ -41,7 +40,6 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_below="@id/event_venue"
-            android:textColor="#FFFFFF"
             android:textSize="16sp"
             android:layout_marginStart="10dp"/>
 
