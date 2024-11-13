@@ -27,116 +27,90 @@
             android:layout_height="wrap_content"
             android:orientation="vertical">
 
-            <com.google.android.material.textfield.TextInputLayout
-                android:id="@+id/eventLayout"
-                style="@style/Widget.Material3.TextInputLayout.FilledBox.Dense"
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_event_title"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginEnd="15dp"
+                android:background="@drawable/button_edittext_login_border"
+                android:hint="Event title"
+                android:inputType="textCapWords"
+                android:textColor="#000000"
+                android:textColorHint="#878787"
+                android:textColorLink="#CECECE" />
+
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_event_description"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="15dp"
                 android:layout_marginTop="15dp"
                 android:layout_marginEnd="15dp"
-                android:hint="Event Title">
+                android:background="@drawable/button_edittext_login_border"
+                android:hint="Event description"
+                android:inputType="textCapSentences|textMultiLine"
+                android:textColor="#000000"
+                android:textColorHint="#878787"
+                android:textColorLink="#CECECE" />
 
-                <com.google.android.material.textfield.TextInputEditText
-                    android:id="@+id/et_event_title"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:inputType="textCapWords"
-                    android:textColorHint="#C8C8C8"
-                    android:textColorLink="#CECECE" />
-
-            </com.google.android.material.textfield.TextInputLayout>
-
-
-            <com.google.android.material.textfield.TextInputLayout
-                android:id="@+id/descriptionLayout"
-                style="@style/Widget.Material3.TextInputLayout.FilledBox.Dense"
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_event_venue"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_below="@id/eventLayout"
                 android:layout_marginStart="15dp"
                 android:layout_marginTop="15dp"
                 android:layout_marginEnd="15dp"
-                android:hint="Event Description">
+                android:background="@drawable/button_edittext_login_border"
+                android:hint="Event venue"
+                android:inputType="textCapWords"
+                android:textColor="#000000"
+                android:textColorHint="#878787"
+                android:textColorLink="#CECECE" />
 
-                <com.google.android.material.textfield.TextInputEditText
-                    android:id="@+id/et_event_description"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:inputType="textCapSentences|textMultiLine"
-                    android:textColorHint="#C8C8C8"
-                    android:textColorLink="#CECECE" />
-
-            </com.google.android.material.textfield.TextInputLayout>
-
-
-            <com.google.android.material.textfield.TextInputLayout
-                android:id="@+id/venueLayout"
-                style="@style/Widget.Material3.TextInputLayout.FilledBox.Dense"
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_available_seats"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_below="@id/descriptionLayout"
                 android:layout_marginStart="15dp"
                 android:layout_marginTop="15dp"
                 android:layout_marginEnd="15dp"
-                android:hint="Event Venue">
+                android:background="@drawable/button_edittext_login_border"
+                android:hint="Seats available"
+                android:inputType="number"
+                android:textColor="#000000"
+                android:textColorHint="#878787"
+                android:textColorLink="#CECECE" />
 
-                <com.google.android.material.textfield.TextInputEditText
-                    android:id="@+id/et_event_venue"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:inputType="textCapWords"
-                    android:textColorHint="#C8C8C8"
-                    android:textColorLink="#CECECE" />
-
-            </com.google.android.material.textfield.TextInputLayout>
-
-            <com.google.android.material.textfield.TextInputLayout
-                android:id="@+id/seatsLayout"
-                style="@style/Widget.Material3.TextInputLayout.FilledBox.Dense"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_below="@id/venueLayout"
-                android:layout_marginStart="15dp"
-                android:layout_marginTop="15dp"
-                android:layout_marginEnd="15dp"
-                android:hint="Seats Available">
-
-                <com.google.android.material.textfield.TextInputEditText
-                    android:id="@+id/et_available_seats"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:inputType="number"
-                    android:textColorHint="#C8C8C8"
-                    android:textColorLink="#CECECE" />
-
-            </com.google.android.material.textfield.TextInputLayout>
 
             <TextView
                 android:id="@+id/tv_event_day"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
                 android:layout_marginStart="15dp"
+                android:layout_marginTop="16dp"
                 android:text="Event Day:"
                 android:textColor="#000000"
                 android:textSize="24sp"
-                android:textStyle="bold"/>
+                android:textStyle="bold" />
 
             <LinearLayout
-                android:orientation="horizontal"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="8dp"
                 android:layout_marginStart="15dp"
-                android:layout_marginEnd="15dp">
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="15dp"
+                android:orientation="horizontal">
+
                 <TextView
                     android:id="@+id/tv_date"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Date:"
                     android:textColor="#000000"
-                    android:textSize="20sp"/>
+                    android:textSize="20sp" />
 
                 <TextView
                     android:id="@+id/tv_selected_date"
@@ -144,12 +118,14 @@
                     android:layout_height="wrap_content"
                     android:textAlignment="center"
                     android:textColor="@color/black"
-                    android:textSize="20sp"/>
+                    android:textSize="20sp" />
 
                 <Button
                     android:id="@+id/btn_pick_date"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:background="@drawable/button_date_picker"
+                    android:backgroundTint="#2196F3"
                     android:text="Pick Date"
                     android:textAllCaps="false" />
             </LinearLayout>
@@ -162,6 +138,8 @@
                 android:layout_gravity="center"
                 android:layout_marginTop="20dp"
                 android:backgroundTint="#34A853"
+                android:paddingLeft="50dp"
+                android:paddingRight="50dp"
                 android:text="Add"
                 android:textColor="#FFFFFF" />
         </LinearLayout>

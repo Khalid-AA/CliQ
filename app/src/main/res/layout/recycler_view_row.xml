@@ -1,15 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/Widget.Material3.CardView.Elevated"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:layout_marginStart="10dp"
-    android:layout_marginEnd="10dp"
     android:layout_marginTop="4dp"
+    android:layout_marginEnd="10dp"
     android:layout_marginBottom="4dp"
+    android:backgroundTint="#000000"
     app:cardCornerRadius="15dp"
-    app:cardElevation="10dp"
-    style="@style/Widget.Material3.CardView.Elevated">
+    app:cardElevation="10dp">
 
     <RelativeLayout
         android:layout_width="match_parent"
@@ -18,33 +19,34 @@
 
         <!-- Club Name -->
         <TextView
+            android:id="@+id/list_club_name"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:id="@+id/list_club_name"
+            android:singleLine="true"
+            android:textColor="#FFFFFF"
             android:textSize="24sp"
-            android:textStyle="bold"
-            android:singleLine="true"/>
+            android:textStyle="bold" />
 
         <!-- Club Email -->
         <TextView
+            android:id="@+id/list_club_email"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_below="@id/list_club_name"
-            android:id="@+id/list_club_email"
-            android:textSize="16sp"
             android:textColor="#0073E6"
-            android:visibility="gone"/>
+            android:textSize="16sp"
+            android:visibility="gone" />
 
         <!-- Members Count -->
         <TextView
+            android:id="@+id/list_club_member_count"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_below="@id/list_club_email"
-            android:id="@+id/list_club_member_count"
-            android:textSize="14sp"
+            android:paddingTop="4dp"
             android:textColor="#888888"
-            android:visibility="gone"
-            android:paddingTop="4dp"/>
+            android:textSize="14sp"
+            android:visibility="gone" />
 
     </RelativeLayout>
 

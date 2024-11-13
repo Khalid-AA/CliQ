@@ -162,19 +162,21 @@
                 android:gravity="center">
 
                 <Button
+                    android:id="@+id/btn_delete_event"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:layout_marginEnd="50dp"
                     android:backgroundTint="#FFFF4444"
                     android:text="Delete"
-                    android:id="@+id/btn_delete_event"
-                    android:layout_marginEnd="50dp"/>
+                    android:textColor="#FFFFFF" />
 
                 <Button
+                    android:id="@+id/btn_save_event"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:backgroundTint="#34A853"
                     android:text="Save"
-                    android:id="@+id/btn_save_event" />
+                    android:textColor="#FFFFFF" />
 
             </LinearLayout>
 
